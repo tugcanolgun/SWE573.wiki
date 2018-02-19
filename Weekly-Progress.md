@@ -31,3 +31,7 @@ The following lists are the basics that can be done via Twitter API
 
 * Upload media
 * Access media
+
+## Labels
+
+For Issues, "Feature", "High Priority" and "Low Priority" labels were created.
