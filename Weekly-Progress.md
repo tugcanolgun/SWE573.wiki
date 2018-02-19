@@ -1,0 +1,33 @@
+# Week #1
+
+The project repository is built according to the requirements given in Piazza page of SWE573.
+
+## Researches
+### Git
+As git is something that I use daily basis. I believe I am proficient enough to be able to use for throughout the course. But as the course requires to research the git anyway, I read the advanced topics that I rarely use from [Git Documentation](https://git-scm.com/doc)
+
+### Twitter API
+
+The following lists are the basics that can be done via Twitter API
+
+**Accounts and users**
+
+* Mute, block and report users
+* Follow, search, and get users
+* Create and manage lists
+
+**Tweets**
+
+* Post, retrieve and engage with Tweets
+* Get Tweet timelines
+* Search Tweets
+
+**Direct Messages**
+
+* Direct Message API features
+* Sending and receiving events
+
+**Media**
+
+* Upload media
+* Access media
