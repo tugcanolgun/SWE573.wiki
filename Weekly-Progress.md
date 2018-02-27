@@ -35,3 +35,11 @@ The following lists are the basics that can be done via Twitter API
 ## Labels
 
 For Issues, "Feature", "High Priority" and "Low Priority" labels were created.
+
+# Week #2
+Requirements for the project is written: [https://github.com/tugcanolgun/SWE573/wiki/Requirements](Wiki page)
+
+Subject and the aim of the project has been designated as more of a research project rather than complete product. As the aim is to find a correlation between cryptocurrency trends and twitter chatter and as the existence of the correlation is not clear and the possibility of finding one is not guaranteed.
+
+# Week #3 
+Project plan is now ready and uploaded to the repository as a pdf file and editable ProjectLibre file.
