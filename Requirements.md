@@ -5,13 +5,12 @@ Initial thought of the project is cryptocurrency trends based on twitter chatter
 ## Functional Requirements
 1. Twitter API will be used to fetch twitter messages.
 
-1.1. Users will be able to choose a cryptocurrency on the list, upon choosing a portion of the messages related to the cryptocurrency will be shown.
-
+    1.1. Users will be able to choose a cryptocurrency on the list, upon choosing a portion of the messages related to the cryptocurrency will be shown.
 2. Bittrex API will be used to fetch cryptocurrency prices.
 
-2.1. Users will be able to choose a cryptocurrency on the list, upon choosing the prices will be fetched.
+    2.1. Users will be able to choose a cryptocurrency on the list, upon choosing the prices will be fetched.
 
-2.2. Users will be able to choose date range and frequency for the cryptocurrency they choose.
+    2.2. Users will be able to choose date range and frequency for the cryptocurrency they choose.
 2. Cryptocurrency names will be added to the database manually.
 3. The system must analyse the historical prices with the twitter messages along with the new ones.
 4. The system must analyse the total market volume and twitter chatter.
