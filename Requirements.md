@@ -12,9 +12,13 @@ Initial thought of the project is cryptocurrency trends based on twitter chatter
 
     2.2. Users will only be able to see the frequency correlated with the existing tweets and analysis in the database.
 3. A script must be run indefinitely to gather new tweets.
+
     3.1. Popular cryptocurrencies must be fetched from coinmarketcap API and written to the database.
+
     3.2. New tweets must be fetched from newly added cryptocurrencies and written to the database.
+
     3.3. When each cycle is over, sedimental analysis of newly added tweets must be executed.
+
 4. Cryptocurrency names will be added to the database manually depending on trust levels of sediment analysis.
 5. The system must analyse the historical prices with the twitter messages along with the new ones.
 6. The system must analyse the total market volume and twitter chatter.
