@@ -43,3 +43,15 @@ Subject and the aim of the project has been designated as more of a research pro
 
 # Week #3 
 Project plan is now ready and uploaded to the repository as a pdf file and editable ProjectLibre file.
+
+# Week #4
+Django project has been created. Creation carried using django tutorial on [here](https://docs.djangoproject.com/en/2.0/intro/tutorial01/)
+
+# Week #5
+Cryptocurrency APIs have been investigated. As most of them do not provide any historical data regarding cryptocurrency prices (low and high) and volume (daily), also some of them lack information, alternative is necessary.
+
+# Week #6
+For daily price fetching coinmarketcap API is going to be used: [https://coinmarketcap.com/api/](https://coinmarketcap.com/api/)
+For historical crypto price fetching cryptocompare API is going to be used: [https://www.cryptocompare.com/api/](https://www.cryptocompare.com/api/)
+
+With the tests on tweets, the limit of free twitter API proved to be very problematic. Thus another implementation idea may be necessary.
