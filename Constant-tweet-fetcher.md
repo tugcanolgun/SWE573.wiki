@@ -5,7 +5,7 @@ Scripts are explained below:
 ## run
 Script named "run" should be executed in 
 ```
-nohup run > log_run.log &
+nohup python3 run.py > log_run.log &
 ```
 log_run.log will only hold the logs regarding nohup function of unix system whereas log_crypto.log, which is created by crypto.py will contain the status of the program.
 run script imports crytpo module and runs its functions. 
