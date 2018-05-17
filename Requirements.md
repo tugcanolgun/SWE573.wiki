@@ -21,9 +21,8 @@ Initial thought of the project is cryptocurrency trends based on twitter chatter
 
 4. Cryptocurrency names will be added to the database manually depending on trust levels of sediment analysis.
 5. The system must analyse the historical prices with the twitter messages along with the new ones.
-6. The system must analyse the total market volume and twitter chatter.
-7. The frontend must display the results in a user friendly manner.
-8. The system must store the used data in a database for not to exceed API fetching limits.
+6. The frontend must display the results in a user friendly manner.
+7. The system must store the used data in a database for not to exceed API fetching limits.
 
 ## Non-Functional Requiremens
 1. Project must use only free libraries. 
